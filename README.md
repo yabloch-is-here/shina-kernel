@@ -3,7 +3,7 @@ unix-like kernel.
 
 ---
 
-# ARCHITECTURES
+### ARCHITECTURES
 
 - [x] x86-32 -- ig
 - [ ] x86-64

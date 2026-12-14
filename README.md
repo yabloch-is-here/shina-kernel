@@ -1,4 +1,9 @@
 # shina-kernel
 unix-like kernel.
-компилятор clang или gcc 
-как яблочь решит
+
+---
+
+# ARCHITECTURES
+
+- [x] x86-32 -- ig
+- [] x86-64

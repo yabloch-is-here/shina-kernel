@@ -1,5 +1,5 @@
-# shina-kernel
-unix-like kernel.
+# SHINA KERNEL
+## unix-like kernel.
 
 ---
 
@@ -7,3 +7,8 @@ unix-like kernel.
 
 - [x] x86-32 -- ig
 - [ ] x86-64
+
+---
+
+### CURRENT STATE
+- [ ] Syscalls

@@ -20,7 +20,7 @@ LD := ld
 GRUB_MKRESCUE := grub-mkrescue
 QEMU := qemu-system-i386
 
-CFLAGS := -m32 -std=gnu99 --ffreestanding -02 -Wall -Wextra -fno-exceptions -fno-stack-protector
+CFLAGS := -m32 -std=gnu99 -ffreestanding -O2 -Wall -Wextra -fno-exceptions -fno-stack-protector
 ASFLAGS := -f elf32
 LDFLAGS := -m elf_i386 -T $(SRC_DIR)/linker.ld -nostdlib
 

@@ -14,7 +14,7 @@ SRC_DIR := src
 BUILD_DIR := build
 ISO_DIR := $(BUILD_DIR)/isodir
 
-CC := gcc
+CC := clang
 AS := nasm
 LD := ld
 GRUB_MKRESCUE := grub-mkrescue
